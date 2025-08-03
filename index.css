@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    max-height: 100vh;
+    gap: 40px;
+    align-items: flex-start;
+    margin: 20px auto;
+    padding: 0 20px;   
+}
+
+#main{
+    height: auto;
+    width: 45%;
+    object-fit: conver;
+}
+.text{
+    flex: 1;
+    margin: 10px;
+    padding: 20px;
+    position: relative;
+    right: 0;
+}
+h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 20px;
+}
+#size{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    font-weight: 650;
+    margin-bottom: 10px;
+
+}
+button{
+    border: none;
+    border-radius: 50%;
+    padding: 10px;
+    cursor: pointer;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: medium;
+    font-weight: 500;
+}
+.size{
+    display: flex;
+    gap: 10px;
+    margin: 5px;
+    margin-bottom: 20px;
+}
+button:hover{
+    color: white;
+    background-color: black;
+}
+#add{
+    text-align: center;
+    border-radius: 20px;
+    padding:10px 50px ;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#des{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+ul{
+    margin-top: 10px;
+}
+li{
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#add:hover{
+    background-color: orange;
+}
+#add:active{
+    background-color: black;
+}
+.more,img{
+    height: 30%;
+    width: 45%;
+    cursor: pointer;
+    background-color: white;
+    display: flex;
+    gap: 10px;
+    position: relative;
+    left: 15px;
+    
+}
+.select p{
+    position: relative;
+    top: -20px;
+    left: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+}
+.colors{
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+.colors button {
+     width: 40px;
+     height: 40px;
+     cursor: pointer;
+     border: 2px solid #aaa;
+}
+#bblack {
+    background-color: black;
+}
+#bblack:hover {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+/* Violet button */
+#bviolet {
+    background-color: rgba(0, 0, 255, 0.66);
+}
+#bviolet:hover {
+    background-color: rgba(0, 0, 255, 0.85);
+}
+
+/* Olive button */
+#bolive {
+    background-color: olivedrab;
+}
+#bolive:hover {
+    background-color: #6b8e23cc; /* Lighter olive */
+}
+
+/* White button */
+#bwhite {
+    background-color: rgb(223, 217, 217);
+}
+#bwhite:hover {
+    background-color: rgb(200, 200, 200);
+}
+#bblack:active{
+    background-color: black;
+}
+#bviolet:active{
+    background-color: rgba(0, 0, 255, 0.66);
+}
+#bolive:active{
+    background-color: olivedrab;
+}
+#bwhite:active{
+    background-color: rgb(223, 217, 217);
+}
+@media screen and (min-width: 1400px) {
+  .container {
+    justify-content: center;
+    gap: 60px;
+  }
+
+  .text {
+    flex: 0 0 45%; /* Prevents stretching too wide */
+  }
+
+  #main {
+    width: 45%;
+  }
+}
+body {
+    background-color: #f9f9f9;
+}
+
